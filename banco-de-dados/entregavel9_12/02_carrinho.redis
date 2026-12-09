@@ -1,0 +1,5 @@
+HSET cart:user:1 produto:1 2 produto:2 1
+HGETALL cart:user:1
+EXPIRE cart:user:1 86400
+TTL cart:user:1
+DEL cart:user:1
