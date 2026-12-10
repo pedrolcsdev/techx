@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-label="Jogo multiplayer — visão de alto nível">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#345"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8fafc"/><text x="30" y="35" font-family="Arial" font-size="21" font-weight="bold" fill="#14283d">Jogo multiplayer — visão de alto nível</text>
+<polyline points="210,132 330,175" fill="none" stroke="#345" stroke-width="2" marker-end="url(#a)"/><text x="225" y="125" font-family="Arial" font-size="12" fill="#263b50" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">ações / estado</text>
+<polyline points="330,185 210,145" fill="none" stroke="#345" stroke-width="2" marker-end="url(#a)"/><text x="235" y="170" font-family="Arial" font-size="12" fill="#263b50" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">atualizações</text>
+<polyline points="210,252 330,210" fill="none" stroke="#345" stroke-width="2" marker-end="url(#a)"/><text x="225" y="245" font-family="Arial" font-size="12" fill="#263b50" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">ações / estado</text>
+<polyline points="330,220 210,265" fill="none" stroke="#345" stroke-width="2" marker-end="url(#a)"/><text x="230" y="285" font-family="Arial" font-size="12" fill="#263b50" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">atualizações</text>
+<polyline points="540,190 660,190" fill="none" stroke="#345" stroke-width="2" marker-end="url(#a)"/><text x="555" y="180" font-family="Arial" font-size="12" fill="#263b50" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">salva resultado</text>
+<rect x="30" y="100" width="180" height="65" rx="5" fill="#fff" stroke="#33617b" stroke-width="2"/>
+<text x="120.0" y="122" text-anchor="middle" font-family="Arial" font-size="14" fill="#14283d">Jogador A</text>
+<text x="120.0" y="140" text-anchor="middle" font-family="Arial" font-size="14" fill="#14283d">Cliente do jogo</text>
+<rect x="30" y="220" width="180" height="65" rx="5" fill="#fff" stroke="#33617b" stroke-width="2"/>
+<text x="120.0" y="242" text-anchor="middle" font-family="Arial" font-size="14" fill="#14283d">Jogador B</text>
+<text x="120.0" y="260" text-anchor="middle" font-family="Arial" font-size="14" fill="#14283d">Cliente do jogo</text>
+<rect x="330" y="155" width="210" height="75" rx="5" fill="#fff" stroke="#33617b" stroke-width="2"/>
+<text x="435.0" y="177" text-anchor="middle" font-family="Arial" font-size="14" fill="#14283d">Servidor de partida</text>
+<text x="435.0" y="195" text-anchor="middle" font-family="Arial" font-size="14" fill="#14283d">Valida ações e estado</text>
+<rect x="660" y="155" width="180" height="75" rx="5" fill="#fff" stroke="#33617b" stroke-width="2"/>
+<text x="750.0" y="177" text-anchor="middle" font-family="Arial" font-size="14" fill="#14283d">Armazenamento</text>
+<text x="750.0" y="195" text-anchor="middle" font-family="Arial" font-size="14" fill="#14283d">Resultados da partida</text>
+</svg>
